@@ -4,6 +4,7 @@ Script Python ini mencocokkan penjualan dengan mutasi bank, lalu memberikan stat
 ## Input
 - `mutasi_bank.csv`: kolom `masuk` dan `ref`
 - `penjualan.csv`: kolom `invoice` dan `jumlah`
+- Satu invoice boleh dibayar lebih dari sekali (cicilan)
 
 ## Output
 - `selisih.csv`: kolom `invoice`, `jumlah`, `masuk`, `selisih`, `status`
@@ -28,7 +29,7 @@ invoice,jumlah,masuk,selisih,status
 INV01,500000,500000,0,Lunas
 INV02,750000,750000,0,Lunas
 INV03,300000,0,300000,Belum bayar
-INV04,1200000,1000000,200000,Kurang bayar
+INV04,1200000,1200000,0,Lunas
 INV05,400000,400000,0,Lunas
 INV06,600000,0,600000,Belum bayar
 INV07,900000,900000,0,Lunas
