@@ -9,7 +9,7 @@ with open("mutasi_bank.csv", encoding="utf-8") as m:
         ref_data = baris["ref"]
         masuk_data = baris["masuk"]
         masuk= int(masuk_data)
-        data_bank[ref_data] = masuk
+        data_bank[ref_data] = data_bank.get(ref_data, 0) + masuk
 print(data_bank.values())
 total_uang = sum(data_bank.values())
 print(total_uang)
